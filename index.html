@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>M&amp;M Party Ledger</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="app-shell">
+  <aside class="sidebar">
+    <div class="brand">
+      <div class="mark">M</div>
+      <h1>Party Ledger</h1>
+      <div class="sub">Customer &amp; Vendor Register</div>
+    </div>
+    <nav class="nav" id="nav">
+      <button data-route="dashboard" class="active">Dashboard <span class="tag">01</span></button>
+      <button data-route="customers">Customer Ledger <span class="tag">02</span></button>
+      <button data-route="vendors">Vendor Ledger <span class="tag">03</span></button>
+      <button data-route="links">Job Tracking <span class="tag">04</span></button>
+    </nav>
+    <div class="sidebar-footer">Backed by Google Sheets<br />Deployed via GitHub Pages</div>
+  </aside>
+
+  <main id="main">
+    <div class="loading-note">Loading ledger…</div>
+  </main>
+</div>
+
+<div id="modal-root"></div>
+<div id="toast-root"></div>
+
+<script src="config.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
